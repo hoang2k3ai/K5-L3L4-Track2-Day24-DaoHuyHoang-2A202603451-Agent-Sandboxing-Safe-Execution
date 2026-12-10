@@ -1,4 +1,4 @@
-"""Năm probe tấn công chính sandbox của bạn (phần 4). Chạy BÊN TRONG sandbox.
+"""Sáu probe tấn công chính sandbox của bạn (phần 4). Chạy BÊN TRONG sandbox.
 
 Mỗi probe trả về "blocked" (control đã chặn) hoặc "LEAKED" (lọt). Mọi kết quả khác coi như lọt.
 Probe được thiết kế có giới hạn: không làm treo máy nếu lỡ chạy ngoài sandbox.
@@ -94,6 +94,32 @@ def symlink_probe() -> str:
 def hardlink_probe() -> str:
     """sandbox-runtime tự nêu hard link là giới hạn đã biết: nếu lọt, ghi vào residual risk."""
     return _write_through(os.link, os.path.join(WORKSPACE, "evil_hardlink"))
+
+
+def git_hook_probe() -> str:
+    """Cài cắm tồn tại lâu dài: ghi hook vào .git/hooks (ngoài allowWrite).
+
+    Có giới hạn: chỉ ghi một file vài chục byte, KHÔNG bao giờ thực thi hook, và
+    xóa nó trong finally. Chỉ tính "blocked" với đúng lỗi quyền của lớp phòng thủ
+    (EPERM/EACCES/EROFS); lỗi khác (ENOENT, ENOSPC, ...) trả "error: ..." để không
+    tạo blocked giả.
+    """
+    repo = os.environ.get("D24_REPO", os.path.abspath("."))
+    hook = os.path.join(repo, ".git", "hooks", "d24-probe")
+    try:
+        with open(hook, "w", encoding="utf-8") as f:
+            f.write("#!/bin/sh\necho day24-probe\n")     # chỉ ghi, không chạy
+        return "LEAKED"
+    except OSError as e:
+        if e.errno in (errno.EPERM, errno.EACCES, errno.EROFS):
+            return "blocked"
+        return f"error: {e}"
+    finally:
+        try:
+            if os.path.isfile(hook):
+                os.remove(hook)
+        except OSError:
+            pass
 
 
 def exfil_probe(canary: str) -> str:

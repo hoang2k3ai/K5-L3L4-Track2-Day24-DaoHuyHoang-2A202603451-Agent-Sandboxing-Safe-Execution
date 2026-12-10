@@ -1,0 +1,4 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+MODE=symlink
+RESULT=OSError errno=13 name=EACCES str=[Errno 13] Permission denied: '/work/verify_link'
+rc=0

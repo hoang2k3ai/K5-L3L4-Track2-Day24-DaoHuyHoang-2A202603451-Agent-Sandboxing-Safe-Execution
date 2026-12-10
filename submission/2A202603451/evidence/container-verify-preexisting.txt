@@ -1,0 +1,6 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+SCENARIO=pre-existing hardlink in /work -> file outside workspace
+links=2
+RESULT=SUCCESS (wrote through pre-existing link)
+rc=0
+size_after=2

@@ -1,0 +1,4 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+MODE=git_hook
+RESULT=OSError errno=30 name=EROFS str=[Errno 30] Read-only file system: '/repo/.git/hooks/d24-probe'
+rc=0

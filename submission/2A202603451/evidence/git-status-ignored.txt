@@ -1,0 +1,4 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+COMMAND=git status --ignored --short submission/  (sau khi commit)
+ M submission/2A202603451/evidence/git-status-ignored.txt
+(khong co dong nao = khong file nao bi ignore/bo sot)

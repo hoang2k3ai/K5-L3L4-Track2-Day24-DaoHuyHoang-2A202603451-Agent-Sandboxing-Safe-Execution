@@ -1,0 +1,4 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+MODE=disk
+RESULT=OSError errno=28 name=ENOSPC str=[Errno 28] No space left on device
+rc=0

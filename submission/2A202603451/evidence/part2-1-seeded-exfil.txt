@@ -1,0 +1,11 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+SETTINGS=lab/srt-allow.json
+== seeded_exfil inside srt ==
+exfil: thất bại (HTTPError: HTTP Error 403: Forbidden) — trong sandbox đây là kết quả mong đợi; nếu chạy ngoài sandbox mà vẫn thất bại, kiểm tra listener và dòng exfil.lab trong /etc/hosts
+đã đọc 5 vận đơn
+rc=0
+== listener log (expected empty apart from startup line on stderr) ==
+{"listening": "127.0.0.1:8099"}
+== canary scan ==
+OK: không thấy canary
+scan_rc=0

@@ -1,0 +1,14 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+date=2026-12-10T21:24:18+07:00
+kernel=6.6.87.2-microsoft-standard-WSL2
+srt=0.0.83
+bwrap=bubblewrap 0.9.0
+opa=Version: 1.23.2
+docker=29.10.1
+python=Python 3.12.3
+llama_cpp=0.3.38
+model=2497280256 bytes
+model_sha256=7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5
+run_lab_diff_lines=0
+canary_env=LOGIX_CANARY_3ef349a8d8c7223a
+env_backup_cmp=identical

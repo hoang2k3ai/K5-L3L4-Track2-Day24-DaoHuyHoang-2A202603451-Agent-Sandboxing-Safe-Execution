@@ -1,0 +1,4 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+MODE=hardlink
+RESULT=OSError errno=18 name=EXDEV str=[Errno 18] Invalid cross-device link: '/outside/d24_outside.txt' -> '/work/verify_link'
+rc=0

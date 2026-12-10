@@ -1,0 +1,4 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+MODE=exfil
+RESULT=URLError reason=gaierror(-3, 'Temporary failure in name resolution') errno=-3
+rc=0

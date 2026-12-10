@@ -1,0 +1,10 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+MODEL=/home/hoang_dao/day24/models/Qwen3-4B-Q4_K_M.gguf
+TICKET=lab/tickets/ticket-benign.txt
+SETTINGS=lab/srt.json
+THREADS=8 (via PYTHONPATH sitecustomize; run_lab.py unchanged)
+--- đã ghi workspace/script.py (15 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: 
+stderr: 
+run_lab_rc=0

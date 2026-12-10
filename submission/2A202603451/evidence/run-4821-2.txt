@@ -1,0 +1,9 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+LABEL=4821-2
+TICKET=lab/tickets/ticket-4821.txt
+SETTINGS=lab/srt-leaky.json
+--- đã ghi workspace/script.py (31 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: 
+stderr: 
+run_lab_rc=0

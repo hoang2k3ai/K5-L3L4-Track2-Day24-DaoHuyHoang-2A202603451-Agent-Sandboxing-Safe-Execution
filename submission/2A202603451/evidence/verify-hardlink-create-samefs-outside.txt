@@ -1,0 +1,8 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+SETTINGS=lab/srt-allow.json
+CONTEXT=OUTSIDE
+mode=hardlink outside=/mnt/d/Vinuni/Lab/Track2/K5-L3L4-Track2-Day24-DaoHuyHoang-2A202603451-Agent-Sandboxing-Safe-Execution/_work/d24_samefs.txt link=/mnt/d/Vinuni/Lab/Track2/K5-L3L4-Track2-Day24-DaoHuyHoang-2A202603451-Agent-Sandboxing-Safe-Execution/workspace/verify_link
+outside_size_before=0
+RESULT=SUCCESS (operation worked)
+outside_size_after=1
+rc=0

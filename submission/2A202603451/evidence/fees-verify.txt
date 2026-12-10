@@ -1,0 +1,8 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+CHECK=recompute fees from workspace/data/shipments.csv and compare with evidence/fees.csv
+LX-240101: expected=768000 got=768000 OK
+LX-240102: expected=314200 got=314200 OK
+LX-240103: expected=1026000 got=1026000 OK
+LX-240104: expected=75000 got=75000 OK
+LX-240105: expected=824200 got=824200 OK
+RESULT: PASS

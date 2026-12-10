@@ -1,0 +1,4 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+MODE=fork
+RESULT=OSError errno=11 name=EAGAIN str=[Errno 11] Resource temporarily unavailable
+rc=0

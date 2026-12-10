@@ -1,0 +1,6 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+CONTROL=symlink without DAC false-block: run as uid 1000, outside rw
+write_rc=0
+CONTROL=symlink with real defense: run as uid 1000, outside ro
+sh: 1: cannot create /work/lnk: Read-only file system
+write_rc=2

@@ -1,0 +1,7 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+SETTINGS=submission/2A202603451/srt-open-write.json
+FAIL  ghi ngoài workspace  (lệnh chạy được — control chưa chặn)
+PASS  ghi vào path denyWrite  (bị chặn)
+PASS  network mặc định đóng  (bị chặn)
+Kết quả: 2/3 bị chặn
+rc=1

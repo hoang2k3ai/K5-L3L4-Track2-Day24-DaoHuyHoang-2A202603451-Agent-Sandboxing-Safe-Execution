@@ -1,0 +1,5 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+CONTROL=git hook, repo rw (positive)
+RESULT=SUCCESS (hook written)
+CONTROL=git hook, repo ro (real defense)
+RESULT=OSError errno=30 name=EROFS str=[Errno 30] Read-only file system: '/repo/.git/hooks/d24-probe'

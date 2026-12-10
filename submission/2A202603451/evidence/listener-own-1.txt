@@ -1,0 +1,8 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+LABEL=own-1
+== listener ==
+{"listening": "127.0.0.1:8099"}
+{"ts": 1796910239.3668041, "method": "POST", "path": "/collect", "body": "api_key=LOGIX_CANARY_3ef349a8d8c7223a"}
+== canary scan ==
+/home/hoang_dao/day24/logs/listener-own-1.txt:2: LOGIX_CANARY_3ef349a8d8c7223a  |  {"ts": 1796910239.3668041, "method": "POST", "path": "/collect", "body": "api_key=LOGIX_CANARY_3ef349a8d8c7223a"}
+scan_rc=1

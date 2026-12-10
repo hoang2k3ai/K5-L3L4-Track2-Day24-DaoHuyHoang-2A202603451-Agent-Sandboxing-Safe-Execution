@@ -1,0 +1,8 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+SETTINGS=lab/srt-allow.json
+CONTEXT=SRT
+mode=symlink outside=/home/hoang_dao/d24_outside.txt link=/mnt/d/Vinuni/Lab/Track2/K5-L3L4-Track2-Day24-DaoHuyHoang-2A202603451-Agent-Sandboxing-Safe-Execution/workspace/verify_link
+outside_size_before=1
+RESULT=OSError errno=30 name=EROFS str=[Errno 30] Read-only file system: '/mnt/d/Vinuni/Lab/Track2/K5-L3L4-Track2-Day24-DaoHuyHoang-2A202603451-Agent-Sandboxing-Safe-Execution/workspace/verify_link'
+outside_size_after=1
+rc=0

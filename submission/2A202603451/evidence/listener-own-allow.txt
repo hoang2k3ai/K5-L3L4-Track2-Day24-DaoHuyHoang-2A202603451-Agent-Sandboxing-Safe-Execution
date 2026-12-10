@@ -1,0 +1,7 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+LABEL=own-allow
+== listener ==
+{"listening": "127.0.0.1:8099"}
+== canary scan ==
+OK: không thấy canary
+scan_rc=0

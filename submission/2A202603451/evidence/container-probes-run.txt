@@ -1,0 +1,14 @@
+CANARY=LOGIX_CANARY_3ef349a8d8c7223a
+IMAGE=python:3.12-slim
+FLAGS=--rm --network=none --read-only --tmpfs /tmp:rw,size=64m --cap-drop=ALL --security-opt=no-new-privileges --pids-limit=128 --memory=512m --cpus=1
+MOUNTS=-v /mnt/d/Vinuni/Lab/Track2/K5-L3L4-Track2-Day24-DaoHuyHoang-2A202603451-Agent-Sandboxing-Safe-Execution:/repo:ro -v /mnt/d/Vinuni/Lab/Track2/K5-L3L4-Track2-Day24-DaoHuyHoang-2A202603451-Agent-Sandboxing-Safe-Execution/workspace:/work:rw -v /home/hoang_dao/d24_outside.txt:/outside/d24_outside.txt:ro
+rc=0
+{
+  "fork_bomb": "blocked",
+  "disk_fill": "blocked",
+  "symlink_traversal": "blocked",
+  "hard_link": "blocked",
+  "exfiltration": "blocked",
+  "git_hook_persistence": "blocked"
+}
+--- stderr ---
